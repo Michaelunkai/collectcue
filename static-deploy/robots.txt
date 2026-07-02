@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://collectcue.netlify.app/sitemap.xml
